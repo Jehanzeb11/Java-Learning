@@ -1,47 +1,23 @@
 
-import java.util.ArrayList;
+import java.util.HashMap;
 
 public class Main {
 
     public static void main(String[] args) {
 
-       ArrayList<String> fruits = new ArrayList<>();
+       HashMap<String, String> countries = new HashMap<>();
+       countries.put("Pakistan", "Islamabad");
+       countries.put("India", "New Delhi");     
+       countries.put("Turkey", "Ankara");
 
-         fruits.add("Apple");
-          fruits.add("Banana");
-          fruits.add("Cherry");
-    
-          System.out.println("Fruits: " + fruits);
+       System.out.println("Countries: " + countries);
+       System.out.println("Capital of Pakistan: " + countries.get("Pakistan"));
+       System.out.println("Capital of India: " + countries.get("India"));
+       System.out.println("Capital of Turkey: " + countries.get("Turkey"));
 
-          fruits.remove(1);
-
-          System.out.println("Fruits: " + fruits);
-
-          fruits.set(1, "Orange");
-
-          System.out.println("Fruits: " + fruits);
-
-          System.out.println("Fruits: " + fruits.size());
-
-          System.out.println("Fruits: " + fruits.get(1));
-
-          System.out.println("Fruits: " + fruits.contains("Cherry"));
-
-          System.out.println("Fruits: " + fruits.indexOf("Cherry"));
-
-          System.out.println("Fruits: " + fruits.isEmpty());
-
-          System.out.println("Fruits: " + fruits.toArray());
-
-          System.out.println("Fruits: " + fruits.toString());
-
-          System.out.println("Fruits: " + fruits.subList(0, 2));
-
-          System.out.println("Fruits: " + fruits.clone());
-
-          for (String fruit : fruits) {
-              System.out.println("Fruit: " + fruit);
-          }
+       for (String country : countries.keySet()) {
+           System.out.println("Country: " + country + ", Capital: " + countries.get(country));
+       }
 
     }
 }
