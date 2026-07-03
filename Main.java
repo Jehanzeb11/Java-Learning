@@ -1,26 +1,27 @@
 
-import java.util.HashMap;
+import java.util.HashSet;
 
 public class Main {
 
     public static void main(String[] args) {
 
-       HashMap<String, String> countries = new HashMap<>();
-       countries.put("Pakistan", "Islamabad");
-       countries.put("India", "New Delhi");     
-       countries.put("Turkey", "Ankara");
+        HashSet<String> programmingLanguages = new HashSet();
+        programmingLanguages.add("Java");
+        programmingLanguages.add("Java");
+        programmingLanguages.add("C++");
+        programmingLanguages.add("Python");
+        programmingLanguages.add("JavaScript");
+        
+        System.out.println("Programming languages: " + programmingLanguages);
 
-       System.out.println("Countries: " + countries);
-       System.out.println("Capital of Pakistan: " + countries.get("Pakistan"));
-       System.out.println("Capital of India: " + countries.get("India"));
-       System.out.println("Capital of Turkey: " + countries.get("Turkey"));
+        programmingLanguages.contains("Java");
 
-       for (HashMap.Entry<String, String> entry : countries.entrySet()) {
-    System.out.println(
-        "Country: " + entry.getKey() +
-        ", Capital: " + entry.getValue()
-    );
-}
+        programmingLanguages.remove("C++");
+
+        for (String language : programmingLanguages) {
+            System.out.println(language);
+        }
+
 
     }
 }
