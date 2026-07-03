@@ -1,27 +1,19 @@
-
-import java.util.HashSet;
+import java.util.ArrayList;
 
 public class Main {
 
     public static void main(String[] args) {
+// Generics mean: define what type of data a collection can store.
+     ArrayList<Integer> numbers = new ArrayList<>();
 
-        HashSet<String> programmingLanguages = new HashSet();
-        programmingLanguages.add("Java");
-        programmingLanguages.add("Java");
-        programmingLanguages.add("C++");
-        programmingLanguages.add("Python");
-        programmingLanguages.add("JavaScript");
-        
-        System.out.println("Programming languages: " + programmingLanguages);
+     numbers.add(1);
+     numbers.add(2);
+     numbers.add(3);
+     numbers.add(4);
+     numbers.add(5);
 
-        programmingLanguages.contains("Java");
-
-        programmingLanguages.remove("C++");
-
-        for (String language : programmingLanguages) {
-            System.out.println(language);
+        for (int i = 0; i < numbers.size(); i++) {
+            System.out.println(numbers.get(i));
         }
-
-
     }
 }
