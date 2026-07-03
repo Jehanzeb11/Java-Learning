@@ -15,9 +15,12 @@ public class Main {
        System.out.println("Capital of India: " + countries.get("India"));
        System.out.println("Capital of Turkey: " + countries.get("Turkey"));
 
-       for (String country : countries.keySet()) {
-           System.out.println("Country: " + country + ", Capital: " + countries.get(country));
-       }
+       for (HashMap.Entry<String, String> entry : countries.entrySet()) {
+    System.out.println(
+        "Country: " + entry.getKey() +
+        ", Capital: " + entry.getValue()
+    );
+}
 
     }
 }
