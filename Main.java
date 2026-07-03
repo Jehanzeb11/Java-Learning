@@ -1,19 +1,24 @@
-import java.util.ArrayList;
 
 public class Main {
 
     public static void main(String[] args) {
-// Generics mean: define what type of data a collection can store.
-     ArrayList<Integer> numbers = new ArrayList<>();
+        Box<String> box = new Box<>("Hello, World!");
+        Box<Integer> box2 = new Box<>(7);
+        box = new Box<>("Hello, World!");
+        System.out.println(box.getValue());
+        System.out.println(box2.getValue());
+    }
+}
 
-     numbers.add(1);
-     numbers.add(2);
-     numbers.add(3);
-     numbers.add(4);
-     numbers.add(5);
+class Box<T> {
 
-        for (int i = 0; i < numbers.size(); i++) {
-            System.out.println(numbers.get(i));
-        }
+    private T value;
+
+    public Box(T value) {
+        this.value = value;
+    }
+
+    public T getValue() {
+        return value;
     }
 }
